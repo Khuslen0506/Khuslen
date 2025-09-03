@@ -1,1 +1,1 @@
-# Khuslen
+# algorithm-class
